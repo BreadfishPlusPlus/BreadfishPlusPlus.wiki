@@ -38,4 +38,4 @@ $ grunt
 ```
 wird der Watch-Task gestartet. Dadurch wird, sobald eine Datei in `/src/` verändert wird, automatisch der Dev-Build-Task ausgeführt. Dadurch muss man nicht nach jeder Änderung einen Befehl eingeben um das Skript zu erstellen.
 
-Zudem startet der Watch-Task einen Webserver im Verzeichnis `/out/static/`, wodurch das Skript per `http://127.0.0.1:8080/breadfishplusplus.js` erreichbar ist. Diese URL kann man dann in einem Extra Userscript (siehe [Dev-userscript]()) nutzen um die Änderungen direkt zu testen.
+Zudem startet der Watch-Task einen Webserver im Verzeichnis `/out/static/`, wodurch das Skript per `http://127.0.0.1:8080/breadfishplusplus.js` erreichbar ist. Diese URL kann man dann in einem Extra Userscript (siehe [Dev-userscript](Dev-userscript)) nutzen um die Änderungen direkt zu testen.
