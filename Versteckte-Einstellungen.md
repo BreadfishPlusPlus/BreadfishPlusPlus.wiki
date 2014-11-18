@@ -31,66 +31,48 @@ Folgende Schlüssel sind verfügbar:
 
 ***
 
-#### `option.common.extension.WQMNotification.interval`
-**Standardwert**: `300000`
-> Der Intervall in Millisekunden, in dem geprüft wird ob neue, ungelesene Zitate verfügbar sind.
+#### `option.boards.extension.ircChat.open`
+**Standardwert**: `true`
+>  Ob das Chat-Fenster gerade offen (`true`) oder geschlossen bzw. minimiert (`false`) ist.
 
 ***
 
-#### `option.common.extension.WQMNotification.interval`
-**Standardwert**: `300000`
-> Der Intervall in Millisekunden, in dem geprüft wird ob neue, ungelesene Zitate verfügbar sind.
+#### `option.boards.extension.ircChat.small`
+**Standardwert**: `true`
+> Ob das Chat-Fenster gerade groß, also über den Letzten 10 Beiträgen ist (`false`), oder klein, also am unteren Rechten Bildschirmrand (`true`).
 
 ***
 
-#### `option.common.extension.WQMNotification.interval`
-**Standardwert**: `300000`
-> Der Intervall in Millisekunden, in dem geprüft wird ob neue, ungelesene Zitate verfügbar sind.
+#### `option.common.extension.nicknames.list`
+**Standardwert**: `[]`
+> Die Liste aller gespeicherten Spitznamen. Das löschen dieses Wertes entfernt auch alle vergebenen Spitznamen.
 
 ***
 
-#### `option.common.extension.WQMNotification.interval`
-**Standardwert**: `300000`
-> Der Intervall in Millisekunden, in dem geprüft wird ob neue, ungelesene Zitate verfügbar sind.
+#### `option.common.extension.reportReasons.list`
+**Standardwert**: `{}`
+> Die Liste mit den vordefinierten Meldungsgründen.
 
 ***
 
-#### `option.common.extension.WQMNotification.interval`
-**Standardwert**: `300000`
-> Der Intervall in Millisekunden, in dem geprüft wird ob neue, ungelesene Zitate verfügbar sind.
+#### `option.common.extension.tooltip.showDelay`
+**Standardwert**: `1000`
+> Die Zeitverzögerung in Millisekunden, bevor ein Tooltip eingeblendet wird.
 
 ***
 
-#### `option.common.extension.WQMNotification.interval`
-**Standardwert**: `300000`
-> Der Intervall in Millisekunden, in dem geprüft wird ob neue, ungelesene Zitate verfügbar sind.
+#### `option.common.extension.tooltip.hideDelay`
+**Standardwert**: `100`
+> Die Zeitverzögerung in Millisekunden, bevor ein Tooltip ausgeblendet wird.
 
 ***
 
-#### `option.common.extension.WQMNotification.interval`
-**Standardwert**: `300000`
-> Der Intervall in Millisekunden, in dem geprüft wird ob neue, ungelesene Zitate verfügbar sind.
+#### `option.common.filter.announcement.suppressed`
+**Standardwert**: `[]`
+> Die Liste mit ausgeblendeten, globalen Ankündigungen. Das löschen dieses Wertes Zeigt auch alle ausgeblendeten Ankündigungen wieder an.
 
 ***
 
-#### `option.common.extension.WQMNotification.interval`
+#### `option.posts.extension.thanks.cache`
 **Standardwert**: `300000`
-> Der Intervall in Millisekunden, in dem geprüft wird ob neue, ungelesene Zitate verfügbar sind.
-
-***
-
-#### `option.common.extension.WQMNotification.interval`
-**Standardwert**: `300000`
-> Der Intervall in Millisekunden, in dem geprüft wird ob neue, ungelesene Zitate verfügbar sind.
-
-***
-
-#### `option.common.extension.WQMNotification.interval`
-**Standardwert**: `300000`
-> Der Intervall in Millisekunden, in dem geprüft wird ob neue, ungelesene Zitate verfügbar sind.
-
-***
-
-#### `option.common.extension.WQMNotification.interval`
-**Standardwert**: `300000`
-> Der Intervall in Millisekunden, in dem geprüft wird ob neue, ungelesene Zitate verfügbar sind.
+> Der Cache indem die Anzahl an Danksagungen für jeden User gespeichert wird.
