@@ -76,3 +76,9 @@ Folgende Schlüssel sind verfügbar:
 #### `option.posts.extension.thanks.cache`
 **Standardwert**: `300000`
 > Der Cache indem die Anzahl an Danksagungen für jeden User gespeichert wird.
+
+***
+
+#### `option.boards.extension.top5box.refreshInterval`
+**Standardwert**: `60000`
+> Der Intervall in dem die letzten 10 Beiträge aktualisiert werden.
