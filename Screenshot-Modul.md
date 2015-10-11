@@ -1,13 +1,11 @@
-Mit Version 3.0.3 wird das neue Screenshot-Modul hinzugefügt, mit dessen hilfe man Screenshots von Themen (immer nur eine Seite) oder nur von Beiträgen machen kann.
+Mit Version 3.0.3 wurde das neue Screenshot-Modul hinzugefügt, mit dessen hilfe man Screenshots von Themen (immer nur eine Seite) oder nur von Beiträgen machen kann.
 
 Wenn das Screenshot-Modul aktiviert ist werden in Themen automatisch Buttons oben und unten neben dem Antwort Buttons hinzugefügt, um einen Screenshot der kompletten Seite zu erstellen:  
-![](https://i.imgur.com/Wl5HGev.png)  
+![](https://i.imgur.com/AENL70d.png)  
 Desweiteren erscheinen Buttons unter jeden Beitrag, um einen Screenshot nur von dem Spezifischen Beitrag zu erstellen:  
-![](https://i.imgur.com/wbYHIty.png)  
-Klickt man auf einen Der Buttons erscheint ein Popup mit der Meldung das der Screenshot gerade erstellt wird, und einem Direktlink zum besagten Screenshot:  
-![](https://i.imgur.com/apiNkjV.png)  
-Nachdem der Screenshot erfolgreich erstellt wurde, oder wenn der Screenshot bereits existiert, wird die Meldung durch eine Vorschau dessen ersetzt:  
-![](https://i.imgur.com/yedqvnh.png)
+![](https://i.imgur.com/Dqy5ho7.png)  
+Klickt man auf einen Der Buttons erscheint ein Popup mit der Meldung das der Screenshot gerade erstellt wird, und einem Direktlink zum besagten Screenshot. Nachdem der Screenshot erfolgreich erstellt wurde, oder wenn der Screenshot bereits existiert, wird die Meldung durch eine Vorschau dessen ersetzt:  
+![](https://zippy.gfycat.com/FoolishKaleidoscopicArmyworm.gif)
 
 # F.A.Q
 ## Wie?
