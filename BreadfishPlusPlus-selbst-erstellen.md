@@ -19,13 +19,13 @@ $ npm run build
 ```
 wird das fertige Skript,`breadfishplusplus.js`, im Verzeichnis `/.public/` erstellt.
 
-### DEV-Build erstellen
+### DEV-Build & Live Server
 Per
 ```bash
-$ npm run dev
+$ npm start
 ```
 wird ein DEV-Build erstellt und ein DEV-Server gestartet. Dadurch ist das fertige Skript automatisch unter [`https://127.0.0.1:8080/breadfishplusplus.js`](https://127.0.0.1:8080/breadfishplusplus.js) verfügbar, und kann somit einfach durch das [Dev-userscript](Dev-userscript) genutzt werden.
 
-Der unterschied zum normalen Build-Task ist, dass das Skript nicht minifiziert wird, sourcemaps enthält (und dadurch einfacher zu debuggen ist), und bei Dateiänderungen automatisch aktualisiert.
+Der unterschied zum normalen Build-Task ist, dass das Skript nicht minifiziert wird, Sourcemaps enthält (und dadurch einfacher zu Debuggen ist), und bei Dateiänderungen automatisch aktualisiert. Das heißt man ändert irgendwas im Sourcecode, das Skript wird automatisch aktualisiert, und man muss lediglich die Seite manuell neu laden um die Änderungen zu sehen.
 
 **Hinweis:** Der DEV-Server nutzt ein self-signed SSL Zertifikat. Sollte Chrome meckern und das Userscript nicht funktionieren, einmal [`https://127.0.0.1:8080/breadfishplusplus.js`](https://127.0.0.1:8080/breadfishplusplus.js) manuell aufrufen und zustimmen.
